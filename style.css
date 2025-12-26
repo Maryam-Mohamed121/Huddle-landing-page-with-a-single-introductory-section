@@ -1,0 +1,164 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:wght@400;600&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --Purple700: #674bafff;
+  --Magenta400: #e882e8ff;
+  --White: #fff;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  background-color: var(--Purple700);
+  background-image: url(images/bg-desktop.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+}
+
+.header {
+  align-self: flex-start;
+}
+
+.content-container {
+  max-width: 1400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+}
+
+.img-contianer,
+.info-container {
+  flex: 1;
+}
+
+.info-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--White);
+  font-family: "Poppins", sans-serif;
+}
+.details {
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: var(--White);
+  line-height: 1.5;
+}
+.register {
+  border: none;
+  width: 30%;
+  padding: 18px;
+  font-size: 1rem;
+  background-color: var(--White);
+  cursor: pointer;
+  border-radius: 32px;
+  color: var(--Purple700);
+  font-family: "Poppins", sans-serif;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+.register:hover {
+  background-color: var(--Magenta400);
+  color: var(--White);
+}
+
+.social-icon-container {
+  align-self: flex-end;
+  margin-top: 3rem;
+  margin-bottom: 2rem;
+  display: flex;
+  gap: 18px;
+}
+.facebook,
+.twitter,
+.instagram {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background-color: transparent;
+  border: 2px solid var(--White);
+  color: var(--White);
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: border 0.3s ease, color 0.3s ease;
+}
+
+.facebook:hover,
+.twitter:hover,
+.instagram:hover {
+  border: 2px solid var(--Magenta400);
+  color: var(--Magenta400);
+}
+
+/* FOOTER */
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: var(--White);
+}
+
+@media (max-width: 1100px) {
+  .content-container {
+    margin: 1.5rem;
+  }
+  .register {
+    width: 50%;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    width: 100vw;
+    background-image: url(images/bg-mobile.svg);
+    background-repeat: no-repeat;
+  }
+  .content-container {
+    flex-direction: column;
+  }
+  .img-contianer,
+  .info-container {
+    flex: auto;
+  }
+
+  .info-container {
+    align-items: center;
+    justify-self: center;
+    text-align: center;
+  }
+
+  .img-contianer img {
+    width: 100%;
+  }
+  .social-icon-container {
+    align-self: center;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+  .details {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  .register {
+    width: 75%;
+  }
+}
